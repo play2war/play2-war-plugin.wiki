@@ -1,0 +1,1 @@
+Welcome to the play2-war-plugin wiki!
