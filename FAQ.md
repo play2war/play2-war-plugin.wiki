@@ -1,0 +1,10 @@
+
+# Which servlet containers are compatible with the plugin ?
+
+See this [feature matrix](https://github.com/dlecan/play2-war-plugin/blob/develop/README.md).
+
+# How to deploy Play 2.0 applications on JBoss 7 @Cloudbees ?
+
+After each deployment of you application, you need to run this :
+
+    bees app:update my-app disableProxyBuffering=true
