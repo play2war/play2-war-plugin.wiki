@@ -1,5 +1,6 @@
+FAQ
 
-# Which servlet containers are compatible with the plugin ?
+#Which servlet containers are compatible with the plugin ?
 
 See this [feature matrix](https://github.com/dlecan/play2-war-plugin/blob/develop/README.md).
 
