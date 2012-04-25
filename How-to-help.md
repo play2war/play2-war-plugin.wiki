@@ -8,3 +8,44 @@ It is already tested with many open-source containers (Tomcat, JBoss, Jetty, Gla
 If you want to help the project, to it on your specific environment !
 
 ## Pulling patches
+
+You can help the project by developing new features or fixing bugs.
+
+### Prerequisit
+
+* [Scala 2.9.x](http://www.scala-lang.org/downloads)
+* [SBT 0.11](https://github.com/harrah/xsbt/wiki)
+
+### Project structure
+
+    ext-runtimes : contains all runtime necessary to launch integration tests (Play 2, ...)
+    project-code : code of the project it self : plugin, war embedded runtime (core) and integration tests
+    sample : Play2 project configured to use Play2War plugin and core. This sample is used by integration tests.
+
+### Build, publish and run integration tests
+
+#### Build and publish plugin and core runtime in local repository
+
+Go to ``PLAY2WAR-HOME/project-code``. To publish plugin and core runtime, run
+
+    sbt publish-local
+
+Artifacts are now published in your local Ivy2 repository (```~/.ivy2/local``)
+
+#### Build Play2 WAR sample
+
+Go to ``PLAY2WAR-HOME/sample``. To build the WAR file, run
+
+    play war
+
+WAR file is built in ``PLAY2WAR-HOME/sample/target``
+
+#### Run integration-tests
+
+Go back to ``PLAY2WAR-HOME/project-code`` and run
+
+    sbt itt
+
+``itt`` is an SBT alias for launching tests only in ``integration-tests`` project. This tasks reuses previously built WAR file in ``sample`` project.
+
+Integration tests uses [Cargo](http://cargo.codehaus.org/) to manage Servlet containers.
