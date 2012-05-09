@@ -1,8 +1,10 @@
 #FAQ
 
-## Which servlet containers are compatible with the plugin ?
+## Which Play2 HTTP features are available on Servlet containers ?
+See [feature matrix](https://github.com/dlecan/play2-war-plugin/blob/develop/README.md#features).
 
-See this [feature matrix](https://github.com/dlecan/play2-war-plugin/blob/develop/README.md).
+## Which servlet containers are compatible with the plugin ?
+See [server compatibility matrix](https://github.com/dlecan/play2-war-plugin/blob/develop/README.md#server-compatibility).
 
 ## How to deploy Play 2.0 applications on JBoss 7 @Cloudbees ? <a name="jboss7-deployment-at-cloudbees">
 
