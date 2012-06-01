@@ -3,7 +3,7 @@
 ## v0.4
 * Play ChunkedResult are now handled. See [demo](http://servlet30.play-war.cloudbees.net/).
 
-AsyncContext timeout has been disable (set to -1) to allow ChunkedResult use.
+AsyncContext timeout has been disabled (set to -1) to allow ChunkedResult use.
 
 * Improvements with Play SimpleResult
 * Integration tests are now running on Tomcat 7 and Jetty 8
