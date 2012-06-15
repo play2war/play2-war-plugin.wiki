@@ -1,12 +1,13 @@
 # Changelog
-## v0.5 (not released yet)
+## v0.5
 ### Core
-* Debug logs of HTTP headers has been improved
-* Multi-part forms now work with Java too (already work with Scala)
+* Debug logs of HTTP headers have been improved ([#50](/dlecan/play2-war-plugin/issues/50))
+* Multi-part forms now work with Java too (already work with Scala) ([#49](/dlecan/play2-war-plugin/issues/49))
 
 ### Plugin
-* `war` task as now an alias of standard `package` task. You can now build your war file with standard `play package`
-* Fat WAR: thanks to a better dependency configuration, WAR files are now half as big as before
+* `war` task as now an alias of standard `package` task. You can now build your war file with standard `play package` command ([#44](/dlecan/play2-war-plugin/issues/44))
+* Fat WAR: thanks to a better dependency configuration, WAR files are now half as big as before ([#48](/dlecan/play2-war-plugin/issues/48))
+* WAR file can now be published with "publish-local" or "publish" ([#53](/dlecan/play2-war-plugin/issues/53))
 
 ## v0.4
 ### Core
