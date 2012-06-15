@@ -6,8 +6,9 @@
 
 ### Plugin
 * `war` task as now an alias of standard `package` task. You can now build your war file with standard `play package` command ([#44](/dlecan/play2-war-plugin/issues/44))
-* Fat WAR: thanks to a better dependency configuration, WAR files are now half as big as before ([#48](/dlecan/play2-war-plugin/issues/48))
+* Thanks to a better dependency configuration, WAR files are now half as big as before ([#48](/dlecan/play2-war-plugin/issues/48))
 * WAR file can now be published with "publish-local" or "publish" ([#53](/dlecan/play2-war-plugin/issues/53))
+* Artifact names in WAR file now follow Maven standard layout : 
 
 ## v0.4
 ### Core
