@@ -1,4 +1,14 @@
 # Changelog
+
+## v0.6
+### Core
+* Enhancements
+  * Upgrade to Play 2.0.2 ([#56](/dlecan/play2-war-plugin/issues/56))
+
+### Plugin
+* Enhancements
+  * upgrade to Play 2.0.2 ([#56](/dlecan/play2-war-plugin/issues/56))
+
 ## v0.5
 ### Core
 * Bugs
