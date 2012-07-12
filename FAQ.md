@@ -11,3 +11,21 @@ See [server compatibility matrix](https://github.com/dlecan/play2-war-plugin/blo
 After each deployment of you application, you need to run this :
 
     bees app:update my-app disableProxyBuffering=true
+## How to set POST and GET data to use UTF-8 encoding?
+
+Try adding this in your web.xml:
+
+    <filter>
+        <filter-name>encodingFilter</filter-name>
+        <filter-class>org.apache.catalina.filters.SetCharacterEncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding</param-name>
+            <param-value>utf-8</param-value>
+        </init-param>
+        <async-supported>true</async-supported>
+    </filter>
+
+    <filter-mapping>
+      <filter-name>encodingFilter</filter-name>
+      <url-pattern>/*</url-pattern>
+    </filter-mapping>
