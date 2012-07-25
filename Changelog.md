@@ -1,5 +1,7 @@
 # Changelog
 
+## v0.7
+
 ## v0.6
 ### Core
 * Enhancements
