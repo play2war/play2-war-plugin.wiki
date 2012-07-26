@@ -7,7 +7,7 @@
 
 ### Plugin
 * Enhancements
-  * Allow deployment on servlet 2.5 containers, thanks to [@takezoe}(/takezoe) ([#1](/dlecan/play2-war-plugin/issues/1), [#4](/dlecan/play2-war-plugin/issues/4) and [#5](/dlecan/play2-war-plugin/issues/5))
+  * Allow deployment on servlet 2.5 containers, thanks to [@takezoe](/takezoe) ([#1](/dlecan/play2-war-plugin/issues/1), [#4](/dlecan/play2-war-plugin/issues/4) and [#5](/dlecan/play2-war-plugin/issues/5))
 
 ## v0.6
 ### Core
