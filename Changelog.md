@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.7.1
+### Core
+ * Bugs
+   * Uri should include query string, thanks to [@takezoe](/takezoe) ([#72](/dlecan/play2-war-plugin/issues/72))
+
+### Plugin
+ * Enhancements
+   * Allow custom manifest in war/ subdirectory, thanks to [@samspycher](/samspycher) ([#71](/dlecan/play2-war-plugin/issues/71))
+
 ## v0.7
 ### Core
 * Enhancements
