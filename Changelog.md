@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.8 (not released yet)
+* Enhancements
+  * Upgrade to Play 2.0.3 ([#76](/dlecan/play2-war-plugin/issues/76))
+
+## v0.7.2
+### Core
+ * Enhancements and bug fixes from Play HTTP core have been reported (mainly "remote address support ") ([#77](/dlecan/play2-war-plugin/issues/77))
+ * Bugs
+  * Fix regression introduced with [#72](/dlecan/play2-war-plugin/issues/72) ([#78](/dlecan/play2-war-plugin/issues/78))
+  * Fix OutOfMemoryError with big file uploads and timeout limit ([#75](/dlecan/play2-war-plugin/issues/75))
+
 ## v0.7.1
 ### Core
  * Bugs
