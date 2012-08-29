@@ -4,6 +4,10 @@
 * Enhancements
   * Upgrade to Play 2.0.3 ([#76](/dlecan/play2-war-plugin/issues/76))
 
+## v0.7.3
+### Core
+  * Fix timeout limit ([#75](/dlecan/play2-war-plugin/issues/75))
+
 ## v0.7.2
 ### Core
  * Enhancements and bug fixes from Play HTTP core have been reported (mainly "remote address support ") ([#77](/dlecan/play2-war-plugin/issues/77))
