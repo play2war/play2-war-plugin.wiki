@@ -1,12 +1,8 @@
 # Changelog
 
-## v0.8 (not released yet)
-* Enhancements
-  * Upgrade to Play 2.0.3 ([#76](/dlecan/play2-war-plugin/issues/76))
-
 ## v0.7.3
 ### Core
-  * Fix timeout limit ([#75](/dlecan/play2-war-plugin/issues/75))
+  * [Because of Tomcat APR bug](http://serverfault.com/questions/419529/tomcat-asynctimeout-and-apr-connector), fix aynctimeout to infinite ([#75](/dlecan/play2-war-plugin/issues/75))
 
 ## v0.7.2
 ### Core
