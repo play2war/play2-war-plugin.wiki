@@ -13,8 +13,10 @@ After each deployment of you application, you need to run this :
     bees app:update my-app disableProxyBuffering=true
 ## How to set POST and GET data to use UTF-8 encoding?
 
-Add this in your `web.xml` (must be located in `MY_PLAY_PROJECT/war/WEB-INF`):
+Add this in your `web.xml` (must be located in `APP_HOME/war/WEB-INF`):
 
+```xml
+...
     <filter>
         <filter-name>encodingFilter</filter-name>
         <filter-class>org.apache.catalina.filters.SetCharacterEncodingFilter</filter-class>
@@ -29,3 +31,5 @@ Add this in your `web.xml` (must be located in `MY_PLAY_PROJECT/war/WEB-INF`):
       <filter-name>encodingFilter</filter-name>
       <url-pattern>/*</url-pattern>
     </filter-mapping>
+...
+```
