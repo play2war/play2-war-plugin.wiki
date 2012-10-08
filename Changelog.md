@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.4
+### Core
+  * Enumerator/iteratee are now stopped when client connection is lost (timeout, exception, ...) ([#89](/dlecan/play2-war-plugin/issues/89))
+
 ## v0.7.3
 ### Core
   * [Because of Tomcat APR bug](http://serverfault.com/questions/419529/tomcat-asynctimeout-and-apr-connector), fix aynctimeout to infinite ([#75](/dlecan/play2-war-plugin/issues/75))
