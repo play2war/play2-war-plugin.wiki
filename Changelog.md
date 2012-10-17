@@ -1,11 +1,26 @@
 # Changelog
 
+## v0.8
+### Core
+ * Enhancements
+  * Servlet asynctimeout value is now a build parameter ([#81](/dlecan/play2-war-plugin/issues/81))
+  * Timeout and error events with async servlet requests are now catched ([#82](/dlecan/play2-war-plugin/issues/82))
+  * Conflict between Play logger and JBoss is now fixed ([#54](/dlecan/play2-war-plugin/issues/54))
+ * Bugs
+  * Ebean now works with more than one model class on JBoss 7 ([#86](/dlecan/play2-war-plugin/issues/86))
+
+### Plugin
+ * Bugs
+  * [Servlet 2.5] `web.xml` namespace declaration was wrong ([#97](/dlecan/play2-war-plugin/issues/97))
+
 ## v0.7.4
 ### Core
+ * Bugs
   * Enumerator/iteratee are now stopped when client connection is lost (timeout, exception, ...) ([#89](/dlecan/play2-war-plugin/issues/89))
 
 ## v0.7.3
 ### Core
+ * Bugs
   * [Because of Tomcat APR bug](http://serverfault.com/questions/419529/tomcat-asynctimeout-and-apr-connector), fix aynctimeout to infinite ([#75](/dlecan/play2-war-plugin/issues/75))
 
 ## v0.7.2
