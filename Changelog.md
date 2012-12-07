@@ -1,9 +1,15 @@
 # Changelog
 
+## v0.8.1
+### Core
+ * Enhancements
+  * Servlet 2.5 synctimeout value is now a configuration parameter ([#103](/dlecan/play2-war-plugin/issues/103))
+  * Query strings are now extracted from `HttpServletRequest#getQueryString()` instead of `HttpServletRequest#getParameterMap()` be to more compliant with Servlet specification (`getParameterMap` and `getInputstream` should no be used together) ([#104](/dlecan/play2-war-plugin/issues/104))
+
 ## v0.8
 ### Core
  * Enhancements
-  * Servlet asynctimeout value is now a build parameter ([#81](/dlecan/play2-war-plugin/issues/81))
+  * Servlet 3.0 asynctimeout value is now a configuration parameter ([#81](/dlecan/play2-war-plugin/issues/81))
   * Timeout and error events with async servlet requests are now catched ([#82](/dlecan/play2-war-plugin/issues/82))
   * Conflict between Play logger and JBoss is now fixed ([#54](/dlecan/play2-war-plugin/issues/54))
  * Bugs
