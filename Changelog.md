@@ -11,7 +11,7 @@
 ### Core
  * Enhancements
   * Servlet 2.5 synctimeout value is now a configuration parameter ([#103](/dlecan/play2-war-plugin/issues/103))
-  * Query strings are now extracted from `HttpServletRequest#getQueryString()` instead of `HttpServletRequest#getParameterMap()` be to more compliant with Servlet specification (`getParameterMap` and `getInputstream` should no be used together) ([#104](/dlecan/play2-war-plugin/issues/104))
+  * Query strings are now extracted from `HttpServletRequest#getQueryString()` instead of `HttpServletRequest#getParameterMap()` to be more compliant with Servlet specification (`getParameterMap` and `getInputstream` shouldn't be used together) ([#104](/dlecan/play2-war-plugin/issues/104))
 
 ## v0.8
 ### Core
