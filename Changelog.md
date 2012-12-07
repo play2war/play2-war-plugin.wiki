@@ -7,6 +7,10 @@
   * Play2War is now compatible with Play 2.1-RC1 ([#106](/dlecan/play2-war-plugin/issues/106))
   * Play 2.0.x and 2.1.x can now run on Jetty 9 (tested with Jetty 9.0-M2) ([#94](/dlecan/play2-war-plugin/issues/94))
 
+### Plugin
+ * Enhancements
+  * Play2War is now compatible with Play 2.1-RC1 ([#106](/dlecan/play2-war-plugin/issues/106))
+
 ## v0.8.1
 ### Core
  * Enhancements
