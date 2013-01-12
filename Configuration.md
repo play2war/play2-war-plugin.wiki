@@ -74,7 +74,7 @@ Create a file ``APP_HOME/conf/logger.xml`` with the following content :
 ## Embed custom WAR configuration files
 
 You can embed custom WAR configuration files, such as `MANIFEST.MF`, `web.xml`, ...
-For this, copy then in your `APP_HOME/war` folder. Don't forget to add subfolders !
+For this, copy them in your `APP_HOME/war` folder. Don't forget to add subfolders !
 
 Samples:
 
