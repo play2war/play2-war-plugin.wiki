@@ -82,4 +82,4 @@ Samples:
 
 ## Next step
 
-Continue with [Usage](Deployment).
+Continue with [Usage](Usage).
