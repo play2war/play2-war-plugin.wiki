@@ -56,3 +56,6 @@ Upload or deploy your WAR file to your favorite Application Server if compatible
 ## WAR publishing (Artifactory, Nexus, ...)
 
 Play2war follows SBT rules, so built WAR can be published in a standard way (see [SBT Publish](https://github.com/harrah/xsbt/wiki/Publishing)).
+## Next step
+
+Read the [FAQ](FAQ).
