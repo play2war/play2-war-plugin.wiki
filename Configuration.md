@@ -33,6 +33,8 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).se
 
 ## Configure logging
 
+**If you plan to use JBoss7, please read [JBoss7 logging configuration](ConfigurationLoggingJBoss7) instead**.
+
 You probably need to override default Play 2.0 logging configuration because:
 
 - An external file will be written in ``$USER_HOME/logs/...``
