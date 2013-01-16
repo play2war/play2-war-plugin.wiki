@@ -19,7 +19,27 @@ import PlayProject._
 import com.github.play2war.plugin._
 ```
 
-## Configure servlet container version and add all Play2war settings in your project configuration
+## Add all Play2war settings in your project configuration
+
+```scala
+val appVersion      = "1.0-SNAPSHOT"
+...
+val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).settings(
+  // ... Your own settings here
+).settings(Play2WarPlugin.play2WarSettings: _*)
+```
+
+<a name="config-servlet-container">
+## Configure servlet container version
+
+You have to choose on which kind of servlet container your Play2 application will be deployed:
+
+- Servlet 3.0: Tomcat 7, JBoss 7, JBoss EAP 6, Glassfish 3, Jetty 8, ...
+- Servlet 2.5: Tomcat 6, JBoss AS 5/6, JBoss EAP 5, Glassfish 2, Jetty 7, ...
+
+If you get some 404 errors, you have probably choosen the wrong servlet container version.
+
+### Servlet 3.0 container configuration
 
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
@@ -27,7 +47,17 @@ val appVersion      = "1.0-SNAPSHOT"
 val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).settings(
   // ... Your own settings here
   Play2WarKeys.servletVersion := "3.0"
-  // Or Play2WarKeys.servletVersion := "2.5"
+).settings(Play2WarPlugin.play2WarSettings: _*)
+```
+
+### Servlet 2.5 container configuration
+
+```scala
+val appVersion      = "1.0-SNAPSHOT"
+...
+val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).settings(
+  // ... Your own settings here
+  Play2WarKeys.servletVersion := "2.5"
 ).settings(Play2WarPlugin.play2WarSettings: _*)
 ```
 
