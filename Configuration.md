@@ -29,7 +29,7 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).se
 ).settings(Play2WarPlugin.play2WarSettings: _*)
 ```
 
-<a name="config-servlet-container">
+<a name="servlet-container">
 ## Configure servlet container version
 
 You have to choose on which kind of servlet container your Play2 application will be deployed:
