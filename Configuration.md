@@ -1,14 +1,19 @@
 In the next descriptions, `APP_HOME` is the root of your Play2 application you want to package as a WAR file.
 
-## Add play2war plugin
+## Add Play2War plugin
 
-In ``APP_HOME/project/plugins.sbt``, add:
+In `APP_HOME/project/plugins.sbt`, add:
+
+```scala
+addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.9-RC1")
+```
+
+For Play2War version <= 0.9-RC1, add also:
 
 ```scala
 resolvers += "Play2war plugins release" at "http://repository-play-war.forge.cloudbees.com/release/"
-
-addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.9-RC1")
 ```
+
 ## Import Play2War SBT settings
 
 In ``APP_HOME/project/Build.scala``, add:
