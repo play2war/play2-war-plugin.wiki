@@ -63,6 +63,9 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).se
 ).settings(Play2WarPlugin.play2WarSettings: _*)
 ```
 
+Play2War will generate a default `war/WEB-INF/web.xml` file for you if necessary (= doesn't exist). You can commit it in your SCM or modify it if needed (new filters, encoding, ...).
+This `war/WEB-INF/web.xml` will be then embedded in the generated WAR.
+
 ## Configure logging
 
 **If you plan to use JBoss7, please read [JBoss7 logging configuration](ConfigurationLoggingJBoss7) instead**.
