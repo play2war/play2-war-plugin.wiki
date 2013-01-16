@@ -37,14 +37,14 @@ First, disable default welcome page in ``standalone/configuration/standalone.xml
 
 Then rename the generated war *ROOT.war* before deployment.
 
-### Upload or deploy your WAR file
+## Upload or deploy your WAR file
 
 Upload or deploy your WAR file to your favorite Application Server if compatible (see <a href="#server-compatibility">Compatibility matrix above</a>).
 
-### WAR publishing (Artifactory, Nexus, ...)
+## WAR publishing (Artifactory, Nexus, ...)
 
 Play2war follows SBT rules, so built WAR can be published in a standard way (see [SBT Publish](https://github.com/harrah/xsbt/wiki/Publishing)).
 
-### Next step
+## Next step
 
 Read the [FAQ](FAQ).
