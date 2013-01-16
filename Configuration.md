@@ -50,6 +50,8 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).se
 ).settings(Play2WarPlugin.play2WarSettings: _*)
 ```
 
+**Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
+
 ### Servlet 2.5 container configuration
 
 ```scala
