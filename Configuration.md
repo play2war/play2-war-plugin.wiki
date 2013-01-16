@@ -117,7 +117,9 @@ Samples:
 - `APP_HOME/war/META-INF/MANIFEST.MF` will result in `app_home.war!/META-INF/MANIFEST.MF`
 - `APP_HOME/war/WEB-INF/web.xml` will result in `app_home.war!/WEB-INF/web.xml`
 
-## Sepecial configurations
+## Special configurations
+
+- [Subcontext deployment](ConfigurationSpecialSubContext)
 
 - [Play2 EBean projects on JBoss7](ConfigurationSpecialEBeanJBoss7)
 
