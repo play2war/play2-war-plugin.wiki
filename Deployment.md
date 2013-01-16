@@ -1,9 +1,25 @@
 **Play framework 2.0.x applications must be deployed at root context.**
-Deployment in a subcontext is a known limitation which is fixed for Play 2.1 (still in development).
+If you need to deploy in a subcontext, please use Play 2.1 or later.
 
 ## Subcontext deployment
 
+In the following examples, our Play2 application will by deployed at the following URL:
 
+    http://xxx/my-app
+
+Subcontext = my-app
+
+### Play project configuration
+
+Add this in your `conf/application.conf`:
+
+    application.context=/my-app/
+
+**Don't forget the trailing slash**, or you will get some 404 errors.
+
+### Deployment
+
+Rename the generated war `my-app.war` before deployment.
 
 ## Root context deployment
 
@@ -11,9 +27,9 @@ The proper way to deploy at root context is to include a configuration file into
 
 But you can also deploy at root context without extra configuration files.
 
-### Tomcat 7, Jetty 8/9
+### Tomcat 7, Jetty 7/8/9
 
-Rename the generated war *ROOT.war* before deployment.
+Rename the generated war `ROOT.war` before deployment.
 
 ### JBoss 7.0.x
 
@@ -35,7 +51,7 @@ First, disable default welcome page in ``standalone/configuration/standalone.xml
 </subsystem>
 ```
 
-Then rename the generated war *ROOT.war* before deployment.
+Then rename the generated war `ROOT.war` before deployment.
 
 ## Upload or deploy your WAR file
 
