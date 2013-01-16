@@ -1,4 +1,4 @@
-In the next descriptions, `APP_HOME` is the root of your Play 2.0 application you want to package as a WAR file.
+In the next descriptions, `APP_HOME` is the root of your Play2 application you want to package as a WAR file.
 
 ## Add play2war plugin
 
