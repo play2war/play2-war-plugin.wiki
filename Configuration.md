@@ -5,7 +5,7 @@ In the next descriptions, `APP_HOME` is the root of your Play2 application you w
 In `APP_HOME/project/plugins.sbt`, add:
 
 ```scala
-addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.9-RC1")
+addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.9-RC2")
 ```
 
 For Play2War version <= 0.9-RC1, add also:
