@@ -11,6 +11,7 @@
 ## v0.9-RC1
  * Enhancements
   * Play2War is now compatible with Play 2.1-RC1 ([#106](/dlecan/play2-war-plugin/issues/106))
+
 ### Core
  * Enhancements
   * By default, hidden files and folders located in `MY_PROJECT/war` are now also embedded in WAR package ([#114](/dlecan/play2-war-plugin/issues/114))
