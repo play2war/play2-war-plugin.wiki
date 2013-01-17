@@ -2,6 +2,7 @@
 
 ## v0.9-RC2
  * Enhancements
+  * Play2War is now available on [Maven Central](http://search.maven.org/#search|ga|1|com.github.play2war)
   * Play2War is now compatible with Play 2.1-RC2 ([#122](/dlecan/play2-war-plugin/issues/122))
 
 ### Core
