@@ -118,9 +118,9 @@ For this, copy them in your `APP_HOME/war` folder. Don't forget to add subfolder
 
 Samples:
 
-- `APP_HOME/war/myfile.txt` will result in `app_home.war!/myfile`
-- `APP_HOME/war/META-INF/MANIFEST.MF` will result in `app_home.war!/META-INF/MANIFEST.MF`
-- `APP_HOME/war/WEB-INF/web.xml` will result in `app_home.war!/WEB-INF/web.xml`
+- `APP_HOME/war/myfile.txt` will result in `myapp.war!/myfile`
+- `APP_HOME/war/META-INF/MANIFEST.MF` will result in `myapp.war!/META-INF/MANIFEST.MF`
+- `APP_HOME/war/WEB-INF/web.xml` will result in `myapp.war!/WEB-INF/web.xml`
 
 ## Special configurations
 
