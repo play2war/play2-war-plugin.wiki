@@ -13,4 +13,4 @@ val appDependencies = Seq(
 )
 ```
 
-**Warning**, internal `conf/logger.xml` will ignored. Configure logging output with standard JBoss logging features.
+**Warning**, internal `conf/logger.xml` will be ignored. Configure logging output with standard JBoss logging features.
