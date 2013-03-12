@@ -1,5 +1,10 @@
+You have to choose how your application has to be deployed in your servlet container:
+
+- in a subcontext: http://host:port/myPlayApp/
+- as root context : http://host:port/
+
 **Play framework 2.0.x applications must be deployed at root context.**
-If you need to deploy in a subcontext, please use Play 2.1 or later.
+If you want to deploy in a subcontext, please use Play 2.1 or later.
 
 ## Subcontext deployment
 
