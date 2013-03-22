@@ -1,9 +1,23 @@
 # Changelog
 
-## v0.9-RC2
+## v0.9-RC3
+* Play2War is fully compatible with Play 2.1.0
+* Play2War is compatible with Play 2.1.1-RC1
+* Play2War is compatible with Java 7, on compatible application servers only (eg.: Jetty 9)
+
+### Core
+ * Bugs
+  * Java actions can be executed concurrently ([#136](/dlecan/play2-war-plugin/issues/136))
+  * Flash cookie is removed after next request ([#139](/dlecan/play2-war-plugin/issues/139))
+  * Fix sometimes upload hangs ([#141](/dlecan/play2-war-plugin/issues/141))
+
+### Plugin
  * Enhancements
-  * Play2War is now available on [Maven Central](http://search.maven.org/#search|ga|1|com.github.play2war)
-  * Play2War is now compatible with Play 2.1-RC2 ([#122](/dlecan/play2-war-plugin/issues/122))
+  * War file name can be overriden and configured ([#134](/dlecan/play2-war-plugin/issues/134))
+
+## v0.9-RC2
+* Play2War is now available on [Maven Central](http://search.maven.org/#search|ga|1|com.github.play2war)
+* Play2War is now compatible with Play 2.1-RC2 ([#122](/dlecan/play2-war-plugin/issues/122))
 
 ### Core
  * Bugs
