@@ -1,9 +1,9 @@
 # Changelog
 
-## v0.9-RC3
+## v0.9
 * Play2War is fully compatible with Play 2.1.0
-* Play2War is compatible with Play 2.1.1-RC1
-* Play2War is compatible with Java 7, on compatible application servers only (eg.: Jetty 9)
+* Play2War is fully compatible with Play 2.1.1-RC1
+* Play2War is compatible with Java 7 only on Java 7-compliant application servers (eg.: Jetty 9)
 
 ### Core
  * Bugs
