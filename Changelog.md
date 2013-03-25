@@ -1,8 +1,8 @@
 # Changelog
 
 ## v0.9
-* Play2War is fully compatible with Play 2.1.0
-* Play2War is fully compatible with Play 2.1.1-RC1
+* Play2War is compatible with Play 2.1.0
+* Play2War is compatible with Play 2.1.1-RC1
 * Play2War is compatible with Java 7 only on Java 7-compliant application servers (eg.: Jetty 9)
 
 ### Core
@@ -16,16 +16,15 @@
   * War file name can be overriden and configured ([#134](/dlecan/play2-war-plugin/issues/134))
 
 ## v0.9-RC2
-* Play2War is now available on [Maven Central](http://search.maven.org/#search|ga|1|com.github.play2war)
-* Play2War is now compatible with Play 2.1-RC2 ([#122](/dlecan/play2-war-plugin/issues/122))
+* Play2War is available on [Maven Central](http://search.maven.org/#search|ga|1|com.github.play2war)
+* Play2War is compatible with Play 2.1-RC2 ([#122](/dlecan/play2-war-plugin/issues/122))
 
 ### Core
  * Bugs
   * Fix logging issue on JBoss 7 ([#101](/dlecan/play2-war-plugin/issues/101))
 
 ## v0.9-RC1
- * Enhancements
-  * Play2War is now compatible with Play 2.1-RC1 ([#106](/dlecan/play2-war-plugin/issues/106))
+* Play2War is compatible with Play 2.1-RC1 ([#106](/dlecan/play2-war-plugin/issues/106))
 
 ### Core
  * Enhancements
