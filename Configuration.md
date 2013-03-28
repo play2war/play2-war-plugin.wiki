@@ -12,7 +12,7 @@ Then, add in `APP_HOME/project/plugins.sbt`:
 - For Play 2.1.x applications:
 
 ```scala
-addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.9-RC2")
+addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.9")
 ```
 
 All artifacts are availables on Maven central.
