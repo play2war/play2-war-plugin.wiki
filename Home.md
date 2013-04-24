@@ -2,5 +2,5 @@ Welcome to the play2-war-plugin wiki!
 
 * [Changelog](wiki/Changelog)
 * [FAQ](wiki/FAQ)
-* [Additional Play configuration keys](wiki/AdditionalPlay2ConfigurationKeys)
+* All [Play2War configuration options](wiki/Play2War-configuration-options)
 * [How to help](wiki/How-to-help) ?
