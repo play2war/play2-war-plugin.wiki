@@ -90,6 +90,10 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
 Play2War will generate a default `war/WEB-INF/web.xml` file for you if necessary (= doesn't exist). You can commit it in your SCM or modify it if needed (new filters, encoding, ...).
 This `war/WEB-INF/web.xml` will be then embedded in the generated WAR.
 
+## Other build parameters
+
+[Several other build parameters](Play2War-configuration#build-configuration) can be customized to fit your needs.
+
 ## Configure logging
 
 **If you plan to use JBoss7, please read [JBoss7 logging configuration](ConfigurationLoggingJBoss7) instead**.
@@ -147,9 +151,9 @@ Samples:
 
 - [Play2 EBean projects on JBoss7](ConfigurationSpecialEBeanJBoss7)
 
-## Configure runtime parameters
+## Runtime parameters
 
-[Several runtime parameters](Play2War-configuration-options) can be customized to fit your needs.
+[Several runtime parameters](Play2War-configuration#runtime-options) can be customized to fit your needs.
 
 ## Next step
 
