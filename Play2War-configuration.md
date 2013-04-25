@@ -1,5 +1,17 @@
 ## Build configuration
 
+### Servlet container target version
+* Key: `Play2WarKeys.servletVersion`
+* Expected value: `String`, in `["2.5", "3.0"]`
+* Default value: `3.0`
+
+### Generated WAR file name
+* Key: `Play2WarKeys.targetName`
+* Expected value: `Some[String]`
+* Default value: `$projectsName-$projectsVersion.war`
+
+Destination folder cannot be configured (`YOUR_PROJECT/target`).
+
 ## Runtime configuration
 
 All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
