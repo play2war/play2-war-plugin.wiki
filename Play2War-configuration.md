@@ -5,7 +5,7 @@
 * Expected value: `String`, in `["2.5", "3.0"]`
 * Default value: `3.0`
 
-### Generated WAR file name
+### Target WAR file name
 * Key: `Play2WarKeys.targetName`
 * Expected value: `Some[String]`
 * Default value: `$projectsName-$projectsVersion.war`
