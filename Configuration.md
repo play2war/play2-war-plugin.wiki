@@ -40,9 +40,11 @@ import com.github.play2war.plugin._
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
-val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).settings(
-  // ... Your own settings here
-).settings(Play2WarPlugin.play2WarSettings: _*)
+val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
+  .settings(Play2WarPlugin.play2WarSettings: _*)
+  .settings(
+    // ... Your own settings here
+)
 ```
 
 <a name="servlet-container">
@@ -60,10 +62,12 @@ If you get some 404 errors, you have probably choosen the wrong servlet containe
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
-val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).settings(
-  // ... Your own settings here
-  Play2WarKeys.servletVersion := "3.0"
-).settings(Play2WarPlugin.play2WarSettings: _*)
+val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
+  .settings(Play2WarPlugin.play2WarSettings: _*)
+  .settings(
+    // ... Your own settings here
+    Play2WarKeys.servletVersion := "3.0"
+)
 ```
 
 **Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
@@ -73,10 +77,12 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).se
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
-val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA).settings(
-  // ... Your own settings here
-  Play2WarKeys.servletVersion := "2.5"
-).settings(Play2WarPlugin.play2WarSettings: _*)
+val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
+  .settings(Play2WarPlugin.play2WarSettings: _*)
+  .settings(
+    // ... Your own settings here
+    Play2WarKeys.servletVersion := "2.5"
+)
 ```
 
 Play2War will generate a default `war/WEB-INF/web.xml` file for you if necessary (= doesn't exist). You can commit it in your SCM or modify it if needed (new filters, encoding, ...).
