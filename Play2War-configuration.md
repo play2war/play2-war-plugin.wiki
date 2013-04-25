@@ -1,6 +1,6 @@
-## Build options
+## Build configuration
 
-## Runtime options
+## Runtime configuration
 
 All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
 
