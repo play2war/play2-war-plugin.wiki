@@ -47,6 +47,8 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
 )
 ```
 
+Play2War settings must be inserted **before** your own settings.
+
 <a name="servlet-container">
 ## Configure servlet container version
 
