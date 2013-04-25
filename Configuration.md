@@ -141,7 +141,7 @@ Samples:
 
 ## Configure runtime parameters
 
-[Several runtime parameters](AdditionalPlay2ConfigurationKeys) can be customized to fit your needs.
+[Several runtime parameters](Play2War-configuration-options) can be customized to fit your needs.
 
 ## Next step
 
