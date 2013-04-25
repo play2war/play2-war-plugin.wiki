@@ -7,7 +7,7 @@
 
 ### Target WAR file name
 * Key: `Play2WarKeys.targetName`
-* Expected value: `Some[String]`
+* Expected value: `Option[String]`
 * Default value: `$projectsName-$projectsVersion.war`
 
 Destination folder cannot be configured (`YOUR_PROJECT/target`).
