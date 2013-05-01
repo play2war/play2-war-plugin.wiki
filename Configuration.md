@@ -33,6 +33,7 @@ In ``APP_HOME/project/Build.scala``, add:
 ...
 import ... // other imports
 import com.github.play2war.plugin._
+...
 ```
 
 ## Add all Play2war settings in your project configuration
