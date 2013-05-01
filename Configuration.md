@@ -31,7 +31,7 @@ In ``APP_HOME/project/Build.scala``, add:
 
 ```scala
 ...
-import PlayProject._
+import ... // other imports
 import com.github.play2war.plugin._
 ```
 
