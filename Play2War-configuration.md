@@ -28,4 +28,4 @@ All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
 ### Servlet 2.5 synchronous timeout in seconds
 * Key: `servlet25.synctimeout`
 * Expected value: seconds as integer (a timeout value of zero or less indicates no timeout)
-* Default value: `10`
+* Default value: `60` (`10` for P2W >= 0.9)
