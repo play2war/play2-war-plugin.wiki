@@ -35,7 +35,7 @@ Artifacts are now published in your local Ivy2 repository (```~/.ivy2/local``)
 
 Go to ``PLAY2WAR-HOME/sample``. To build the WAR file, run
 
-    play war
+    sbt war
 
 WAR file is built in ``PLAY2WAR-HOME/sample/target``
 
