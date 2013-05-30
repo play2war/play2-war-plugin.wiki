@@ -12,11 +12,11 @@
 
 Destination folder cannot be configured (`YOUR_PROJECT/target`).
 
-
 ### Disable warning when `web.xml` file not found
 * Key: `Play2WarKeys.disableWarningWhenWebxmlFileFound`
 * Expected value: `Boolean`
 * Default value: `false`
+* Since: 0.9.1
 
 When servlet container >= 3.0 is configured and a `web.xml` can be found in `YOUR_PROJECT/war`, a warning is displayed. This key to skip this warning.
 
@@ -24,6 +24,7 @@ When servlet container >= 3.0 is configured and a `web.xml` can be found in `YOU
 * Key: `Play2WarKeys.filteredArtifacts`
 * Expected value: `Seq[(groupId: String, artifactId: String)]`
 * Default value: `Seq(("javax.servlet", "servlet-api"))`
+* Since: 0.9.1
 
 If you want to filter a jar out of the generated WAR, add your exclusions here.
 
@@ -43,4 +44,4 @@ All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
 ### Servlet 2.5 synchronous timeout in milliseconds
 * Key: `servlet25.synctimeout`
 * Expected value: milliseconds as integer (a timeout value of zero or less indicates no timeout)
-* Default value: `60` (`10` for P2W >= 0.9)
+* Default value: `60` (`10` for Play2war >= 0.9.1)
