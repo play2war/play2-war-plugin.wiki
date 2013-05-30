@@ -13,7 +13,7 @@ You can help the project by developing new features or fixing bugs.
 
 ### Prerequisit
 
-* [SBT 0.12.1](http://www.scala-sbt.org/)
+* [Scala SBT](http://www.scala-sbt.org/)
 
 ### Project structure
 
