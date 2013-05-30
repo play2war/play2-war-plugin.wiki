@@ -12,6 +12,21 @@
 
 Destination folder cannot be configured (`YOUR_PROJECT/target`).
 
+
+### Disable warning when `web.xml` file not found
+* Key: `Play2WarKeys.disableWarningWhenWebxmlFileFound`
+* Expected value: `Boolean`
+* Default value: `false`
+
+When servlet container >= 3.0 is configured and a `web.xml` can be found in `YOUR_PROJECT/war`, a warning is displayed. This key to skip this warning.
+
+### Artifacts to filter from war
+* Key: `Play2WarKeys.filteredArtifacts`
+* Expected value: `Seq[(groupId: String, artifactId: String)]`
+* Default value: `Seq(("javax.servlet", "servlet-api"))`
+
+If you want to filter a jar out of the generated WAR, add your exclusions here.
+
 ## Runtime configuration
 
 All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
