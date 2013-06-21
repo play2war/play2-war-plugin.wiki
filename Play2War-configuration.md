@@ -20,13 +20,19 @@ Destination folder cannot be configured (`YOUR_PROJECT/target`).
 
 When servlet container >= 3.0 is configured and a `web.xml` can be found in `YOUR_PROJECT/war`, a warning is displayed. This key to skip this warning.
 
-### Artifacts to filter from war
+### Artifacts to filter out from war
 * Key: `Play2WarKeys.filteredArtifacts`
 * Expected value: `Seq[(groupId: String, artifactId: String)]`
 * Default value: `Seq(("javax.servlet", "servlet-api"))`
 * Since: 0.9.1
 
-If you want to filter a jar out of the generated WAR, add your exclusions here.
+### Exploded mode for main project's artifact
+* Key: `Play2WarKeys.explodedJar`
+* Expected value: `Boolean`
+* Default value: `false` (not exploded)
+* Since: 0.9.1
+
+Instead of being packaged into `WAR_FILE!/WEB-INF/lib`, your project's artifact (containing controllers, views, ...) can be packaged exploded into `WAR_FILE!/WEB-INF/classes`.
 
 ## Runtime configuration
 
