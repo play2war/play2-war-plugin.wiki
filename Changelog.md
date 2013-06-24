@@ -10,7 +10,6 @@
 
 * Bugs
  * Servlet 2.5: deadlock fix ([#147](/dlecan/play2-war-plugin/issues/147))
- * ([#](/dlecan/play2-war-plugin/issues/))
 
 ### Plugin
 * Enhancements
