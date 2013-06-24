@@ -23,7 +23,7 @@ In `conf/application.conf`, you may add:
 
 **Don't forget the trailing slash**, or you will get some 404 errors.
 
-If this configuration key is now manually set, it is automatically deducted from servlet context.
+If this configuration key is manually set, it is automatically deducted from servlet context.
 
 ### Deployment
 
