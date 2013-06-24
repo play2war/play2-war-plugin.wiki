@@ -6,7 +6,7 @@
  * Allow to filter out dependencies from WAR ([#159](/dlecan/play2-war-plugin/issues/159))
  * Servlet 2.5: throw an exception on lock timeout ([#152](/dlecan/play2-war-plugin/issues/152))
  * Servlet 2.5: lock timeout is now 60s (as for Servlet 3.0) ([#151](/dlecan/play2-war-plugin/issues/151))
- * Sub-context deployment: `application.context` is now optional ([#145](/dlecan/play2-war-plugin/issues/145))
+ * Sub-context deployment: [`application.context` is now optional](https://github.com/dlecan/play2-war-plugin/wiki/Deployment) ([#145](/dlecan/play2-war-plugin/issues/145))
 
 * Bugs
  * Servlet 2.5: deadlock fix ([#147](/dlecan/play2-war-plugin/issues/147))
