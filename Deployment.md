@@ -15,12 +15,15 @@ In the following examples, our Play2 application will by deployed at the followi
 Subcontext = my-app
 
 ### Play project configuration
+As of Play2War 1.x, this configuration is now optional.
 
-Add this in your `conf/application.conf`:
+In `conf/application.conf`, you may add:
 
     application.context=/my-app/
 
 **Don't forget the trailing slash**, or you will get some 404 errors.
+
+If this configuration key is now manually set, it is automatically deducted from servlet context.
 
 ### Deployment
 
