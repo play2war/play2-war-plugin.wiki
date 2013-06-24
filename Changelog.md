@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.0
+### Core
+* Enhancements
+ * Allow to filter out dependencies from WAR ([#159](/dlecan/play2-war-plugin/issues/159))
+ * Servlet 2.5: throw an exception on lock timeout ([#152](/dlecan/play2-war-plugin/issues/152))
+ * Servlet 2.5: lock timeout is now 60s (as for Servlet 3.0) ([#151](/dlecan/play2-war-plugin/issues/151))
+ * Sub-context deployment: `application.context` is now optional ([#145](/dlecan/play2-war-plugin/issues/145))
+
+* Bugs
+ * Servlet 2.5: deadlock fix ([#147](/dlecan/play2-war-plugin/issues/147))
+ * ([#](/dlecan/play2-war-plugin/issues/))
+
+### Plugin
+* Enhancements
+ * Jar-exploded mode: main project's artifact can be exploded into `WEB-INF/classes` ([#150](/dlecan/play2-war-plugin/issues/150))
+ * Allow to disable warning when a `web.xml` file is found in Servlet 3.0 context ([#66](/dlecan/play2-war-plugin/issues/66))
+
 ## v0.9
 * Play2War is compatible with Play 2.1.0
 * Play2War is compatible with Play 2.1.1
