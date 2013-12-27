@@ -5,14 +5,16 @@ In the next descriptions, `APP_HOME` is the root of your Play2 application you w
 Play2War is compatible with all Play2 versions, but Play 2.1 APIs are incompatibles with thoses from Play 2.0. So you have to choose the right version of Play2War:
 
 - Play 2.0.x => Play2War 0.8.1 and earlier
-- Play 2.1.x => Play2War 0.9.x and later
+- Play 2.1.x => Play2War 1.0.x
+- Play 2.1.4+ => Play2War 1.1.x
+- Play 2.2.x => Play2War 1.2.x and later
 
 Then, add in `APP_HOME/project/plugins.sbt`:
 
-- For Play 2.1.x applications:
+- For Play 2.1.x and more applications:
 
 ```scala
-addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "1.0")
+addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "<Play2War_version>")
 ```
 
 All artifacts are availables on Maven central.
