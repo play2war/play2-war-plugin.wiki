@@ -57,17 +57,33 @@ Play2War settings must be inserted **before** your own settings.
 
 You have to choose on which kind of servlet container your Play2 application will be deployed:
 
+- Servlet 3.1: Tomcat 8, Wildfly 8, Glassfish 4, Jetty 9, ...
 - Servlet 3.0: Tomcat 7, JBoss 7, JBoss EAP 6, Glassfish 3, Jetty 8, ...
 - Servlet 2.5: Tomcat 6, JBoss AS 5/6, JBoss EAP 5, Glassfish 2, Jetty 7, ...
 
 If you get some 404 errors, you have probably choosen the wrong servlet container version.
+
+### Servlet 3.1 container configuration
+
+```scala
+val appVersion      = "1.0-SNAPSHOT"
+...
+val main = play.Project(appName, appVersion, appDependencies)
+  .settings(Play2WarPlugin.play2WarSettings: _*)
+  .settings(
+    // ... Your own settings here
+    Play2WarKeys.servletVersion := "3.1"
+)
+```
+
+**Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
 
 ### Servlet 3.0 container configuration
 
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
-val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
+val main = play.Project(appName, appVersion, appDependencies)
   .settings(Play2WarPlugin.play2WarSettings: _*)
   .settings(
     // ... Your own settings here
@@ -82,7 +98,7 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
-val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
+val main = play.Project(appName, appVersion, appDependencies)
   .settings(Play2WarPlugin.play2WarSettings: _*)
   .settings(
     // ... Your own settings here
