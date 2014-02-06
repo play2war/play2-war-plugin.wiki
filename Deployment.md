@@ -61,7 +61,7 @@ First, disable default welcome page in ``standalone/configuration/standalone.xml
 
 Then rename the generated war `ROOT.war` before deployment.
 
-## Containers specific configurations
+## Container configurations
 
 ### Jetty 9
 
