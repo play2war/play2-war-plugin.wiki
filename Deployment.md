@@ -77,4 +77,4 @@ Play2war follows SBT rules, so built WAR can be published in a standard way (see
 
 ## Next step
 
-Continue with [Usage](Usage).
+Read the [FAQ](FAQ).
