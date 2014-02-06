@@ -166,8 +166,6 @@ Samples:
 
 ## Special configurations
 
-- Subcontext deployment: this part of the configuration is covered in [deployment](Deployment) section.
-
 - [Play2 EBean projects on JBoss7](ConfigurationSpecialEBeanJBoss7)
 
 ## Runtime parameters
@@ -176,4 +174,4 @@ Samples:
 
 ## Next step
 
-Continue with [Usage](Usage).
+Continue with [deployment](Deployment) section.
