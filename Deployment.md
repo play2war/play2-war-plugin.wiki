@@ -61,6 +61,12 @@ First, disable default welcome page in ``standalone/configuration/standalone.xml
 
 Then rename the generated war `ROOT.war` before deployment.
 
+## Containers specific configurations
+
+### Jetty 9
+
+If you have configured Play2War to build Servlet 3.0 or 3.1 compatible WAR files, you have to enable ["annotations support"](http://www.eclipse.org/jetty/documentation/current/annotations.html).
+
 ## Upload or deploy your WAR file
 
 Upload or deploy your WAR file to your favorite Application Server if compatible (see <a href="#server-compatibility">Compatibility matrix above</a>).
@@ -71,4 +77,4 @@ Play2war follows SBT rules, so built WAR can be published in a standard way (see
 
 ## Next step
 
-Read the [FAQ](FAQ).
+Continue with [Usage](Usage).
