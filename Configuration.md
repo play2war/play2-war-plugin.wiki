@@ -174,4 +174,4 @@ Samples:
 
 ## Next step
 
-Continue with [deployment](Deployment) section.
+Continue with [Usage](Usage).
