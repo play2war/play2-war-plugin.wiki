@@ -63,6 +63,7 @@ You have to choose on which kind of servlet container your Play2 application wil
 
 If you get some 404 errors, you have probably choosen the wrong servlet container version.
 
+<!---
 ### Servlet 3.1 container configuration
 
 ```scala
@@ -77,8 +78,9 @@ val main = play.Project(appName, appVersion, appDependencies)
 ```
 
 **Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
+--->
 
-### Servlet 3.0 container configuration
+### Servlet 3.0 / 3.1 container configuration
 
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
