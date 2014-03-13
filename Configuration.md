@@ -28,8 +28,8 @@ addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.8.1")
 ```
 
 ## Import Play2War SBT settings
-
-In ``APP_HOME/project/Build.scala``, add:
+There are two possibilities to configure the war plugin:
+### In ``APP_HOME/project/Build.scala``, add:
 
 ```scala
 ...
@@ -37,9 +37,17 @@ import ... // other imports
 import com.github.play2war.plugin._
 ...
 ```
+### In ``APP_HOME/build.sbt``, add:
 
+```scala
+...
+import ... // other imports
+import com.github.play2war.plugin._
+...
+```
 ## Add all Play2war settings in your project configuration
 
+#### In ``APP_HOME/project/Build.scala``:
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
@@ -48,6 +56,15 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
   .settings(
     // ... Your own settings here
 )
+```
+#### In ``APP_HOME/build.sbt``:
+```scala
+...
+version := "1.0-SNAPSHOT"
+<blank line>
+Play2WarPlugin.play2WarSettings
+<blank line>
+// ... Your own settings here
 ```
 
 Play2War settings must be inserted **before** your own settings.
@@ -65,7 +82,7 @@ If you get some 404 errors, you have probably choosen the wrong servlet containe
 
 <!---
 ### Servlet 3.1 container configuration
-
+#### In ``APP_HOME/project/Build.scala``:
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
@@ -76,12 +93,21 @@ val main = play.Project(appName, appVersion, appDependencies)
     Play2WarKeys.servletVersion := "3.1"
 )
 ```
+#### In ``APP_HOME/build.sbt``:
+```scala
+version := "1.0-SNAPSHOT"
+...
+Play2WarPlugin.play2WarSettings
+
+Play2WarKeys.servletVersion := "3.1"
+
+```
 
 **Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
 --->
 
 ### Servlet 3.0 / 3.1 container configuration
-
+#### In ``APP_HOME/project/Build.scala``:
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
@@ -92,11 +118,20 @@ val main = play.Project(appName, appVersion, appDependencies)
     Play2WarKeys.servletVersion := "3.0"
 )
 ```
+#### In ``APP_HOME/build.sbt``:
+```scala
+version := "1.0-SNAPSHOT"
+...
+Play2WarPlugin.play2WarSettings
+
+Play2WarKeys.servletVersion := "3.0"
+
+```
 
 **Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
 
 ### Servlet 2.5 container configuration
-
+#### In ``APP_HOME/project/Build.scala``:
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
@@ -107,7 +142,15 @@ val main = play.Project(appName, appVersion, appDependencies)
     Play2WarKeys.servletVersion := "2.5"
 )
 ```
+#### In ``APP_HOME/build.sbt``:
+```scala
+version := "1.0-SNAPSHOT"
+...
+Play2WarPlugin.play2WarSettings
 
+Play2WarKeys.servletVersion := "2.5"
+
+```
 Play2War will generate a default `war/WEB-INF/web.xml` file for you if necessary (= doesn't exist). You can commit it in your SCM or modify it if needed (new filters, encoding, ...).
 This `war/WEB-INF/web.xml` will be then embedded in the generated WAR.
 
