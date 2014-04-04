@@ -60,8 +60,8 @@ All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
 * Default value: `60` (`10` for Play2war >= 0.9.1)
 
 <a name="internalUploadBufferSide ">
-### Servlet 3.1 TODO
+### Servlet 3.1 internal buffer size for upload. A higher value will consume an upload faster but with higher memory consumption.
 * Key: `servlet31.upload.internalbuffersize`
-* Expected value: 
+* Expected value: integer
 * Default value: 8kb
 * Since: 1.2-beta5
