@@ -2,7 +2,7 @@
 
 ### Servlet container target version
 * Key: `Play2WarKeys.servletVersion`
-* Expected value: `String`, in `["2.5", "3.0"]`
+* Expected value: `String`, in `["2.5", "3.0", "3.1"]`
 * Default value: `3.0`
 
 ### Target WAR file name
@@ -45,6 +45,12 @@ All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
 * Expected value: milliseconds as integer (a timeout value of zero or less indicates no timeout)
 * Default value: `-1`
 * Since: 1.2-beta5
+
+<a name="servlet301asynctimeout">
+### Servlet 3.1 asynchronous timeout in milliseconds
+* Key: `servlet31.asynctimeout`
+* Expected value: milliseconds as integer (a timeout value of zero or less indicates no timeout)
+* Default value: `-1`
 
 <a name="servlet3xasynctimeout">
 <a name="servlet30asynctimeout">
