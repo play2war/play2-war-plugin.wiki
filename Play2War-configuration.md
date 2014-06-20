@@ -39,18 +39,13 @@ Instead of being packaged into `WAR_FILE!/WEB-INF/lib`, your project's artifact 
 All theses keys have to be added in `YOUR_APP/conf/application.conf` file.
 
     key = value
+
 <a name="servlet31asynctimeout">
 ### Servlet 3.1 asynchronous timeout in milliseconds
 * Key: `servlet31.asynctimeout`
 * Expected value: milliseconds as integer (a timeout value of zero or less indicates no timeout)
 * Default value: `-1`
 * Since: 1.2-beta5
-
-<a name="servlet301asynctimeout">
-### Servlet 3.1 asynchronous timeout in milliseconds
-* Key: `servlet31.asynctimeout`
-* Expected value: milliseconds as integer (a timeout value of zero or less indicates no timeout)
-* Default value: `-1`
 
 <a name="servlet3xasynctimeout">
 <a name="servlet30asynctimeout">
