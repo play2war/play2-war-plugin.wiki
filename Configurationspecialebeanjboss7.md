@@ -6,7 +6,7 @@ JBoss 7 uses an abstraction for File System access, named [JBoss VFS](https://co
 
 So, to deploy Play2 projects with EBean persistence on JBoss 7, you will need an integration between Reflection framework and JBoss VFS.
 
-This can be done by adding a new dependency to your project:
+This can be done by adding a new dependency to your project (Scala 2.9 or 2.10 only):
 
 ```scala
 val appDependencies = Seq(
