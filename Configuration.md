@@ -104,7 +104,7 @@ Play2WarKeys.servletVersion := "3.1"
 
 **Don't look for any `web.xml` file in the generated WAR**, Play2War uses annotation-driven servlet to be loaded.
 
-### Servlet 3.0 / 3.1 container configuration
+### Servlet 3.0 container configuration
 #### In ``APP_HOME/project/Build.scala``:
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
