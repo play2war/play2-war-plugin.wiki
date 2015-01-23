@@ -28,7 +28,8 @@ addSbtPlugin("com.github.play2war" % "play2-war-plugin" % "0.8.1")
 ```
 
 ## Import Play2War SBT settings
-There are two possibilities to configure the war plugin:
+Depending on your configuration, the build file can be either ``APP_HOME/project/Build.scala`` or ``APP_HOME/build.sbt``.
+Change the one that already exists like this:
 ### In ``APP_HOME/project/Build.scala``, add:
 
 ```scala
@@ -48,6 +49,7 @@ import com.github.play2war.plugin._
 ## Add all Play2war settings in your project configuration
 
 #### In ``APP_HOME/project/Build.scala``:
+add `.settings(Play2WarPlugin.play2WarSettings: _*)` like this:
 ```scala
 val appVersion      = "1.0-SNAPSHOT"
 ...
@@ -58,6 +60,7 @@ val main = PlayProject(appName, appVersion, appDependencies, mainLang = JAVA)
 )
 ```
 #### In ``APP_HOME/build.sbt``:
+add `Play2WarPlugin.play2WarSettings`
 ```scala
 ...
 version := "1.0-SNAPSHOT"
