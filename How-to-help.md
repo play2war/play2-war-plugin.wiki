@@ -27,7 +27,9 @@ You can help the project by developing new features or fixing bugs.
 
 Go to ``PLAY2WAR-HOME/project-code``. To publish plugin and core runtime, run
 
-    sbt publish-local
+* for Scala 2.10: `sbt publishLocal`
+
+* for Scala 2.11: `sbt -Dplay2war.sbt.scala211 publishLocal`
 
 Artifacts are now published in your local Ivy2 repository (```~/.ivy2/local``)
 
