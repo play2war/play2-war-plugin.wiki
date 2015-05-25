@@ -71,10 +71,6 @@ If you have configured Play2War to build Servlet 3.0 or 3.1 compatible WAR files
 
 Upload or deploy your WAR file to your favorite Application Server if compatible (see <a href="#server-compatibility">Compatibility matrix above</a>).
 
-## WAR publishing (Artifactory, Nexus, ...)
-
-Play2war follows SBT rules, so built WAR can be published in a standard way (see [SBT Publish](https://github.com/harrah/xsbt/wiki/Publishing)).
-
 ## Next step
 
 Read the [FAQ](FAQ).
