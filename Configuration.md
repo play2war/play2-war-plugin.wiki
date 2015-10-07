@@ -5,15 +5,15 @@ In the next descriptions, `APP_HOME` is the root of your Play2 application you w
 Play2War is compatible with all Play2 versions, but Play 2.1 APIs are incompatibles with thoses from Play 2.0. So you have to choose the right version of Play2War:
 
 ### Supported versions
-- Play 2.2.x  => P2W 1.2.1
-- Play 2.3.0 -> 2.3.1 => 1.3-beta1 (Scala 2.10 & 2.11)
+- Play 2.2.x : P2W 1.2.1
+- Play 2.3.0 -> 2.3.1 : P2W 1.3-beta1 (Scala 2.10 & 2.11)
 - Play 2.3.2+ : 1.3-beta3 (Scala 2.10 & 2.11)
 - Play 2.4.0+ : 1.4-beta1 (Scala 2.10 & 2.11)
 
 ### Archived versions
-- Play 2.0.x  => P2W 0.8.1 and earlier
-- Play 2.1.x  => P2W 1.0.x
-- Play 2.1.4+ => P2W 1.1.x
+- Play 2.0.x : P2W 0.8.1 and earlier
+- Play 2.1.x : P2W 1.0.x
+- Play 2.1.4+ : P2W 1.1.x
 
 ### Repository configuration
 
