@@ -12,8 +12,8 @@ Play2War is compatible with all Play2 versions, but Play 2.1 APIs are incompatib
 
 ### Archived versions
 - Play 2.0.x : P2W 0.8.1 and earlier
-- Play 2.1.x : P2W 1.0.x
-- Play 2.1.4+ : P2W 1.1.x
+- Play 2.1.0 -> 2.1.3 : P2W 1.0.2
+- Play 2.1.4+ : P2W 1.1.1
 
 ### Repository configuration
 
