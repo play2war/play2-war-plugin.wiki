@@ -50,3 +50,15 @@ Go back to ``PLAY2WAR-HOME/project-code`` and run
 ``itt`` is an SBT alias for launching tests only in ``integration-tests`` project. This tasks reuses previously built WAR file in ``sample`` project.
 
 Integration tests uses [Cargo](http://cargo.codehaus.org/) to manage Servlet containers.
+
+#### Release and publish plugin and core runtime in Maven Central
+
+Go to ``PLAY2WAR-HOME/project-code``. To publish plugin and core runtime, run
+
+* for Scala 2.10: `sbt publishSigned`
+
+Then publish the staging repository here: https://oss.sonatype.org/#stagingRepositories
+
+* for Scala 2.11: `sbt -Dplay2war.sbt.scala211 publishSigned`
+
+Then publish the staging repository here: https://oss.sonatype.org/#stagingRepositories
